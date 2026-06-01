@@ -11,3 +11,6 @@ Usage
 - Open Claude Desktop
 - Connect MCP
 - Start chatting
+
+Test
+- $ npx playwright test

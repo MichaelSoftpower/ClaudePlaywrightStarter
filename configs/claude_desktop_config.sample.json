@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "playwright": {
+      "command": "cmd",
+      "args": [
+        "/c",
+        "C:\\ClaudePlaywrightStarter\\scripts\\start-mcp.bat"
+      ]
+    }
+  }
+}
